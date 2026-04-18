@@ -1,0 +1,35 @@
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Backend (Maven/Spring)
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/boot.log
+backend/error.log
+backend/*.json
+
+# Frontend (Node/React)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Docker
+.docker/
